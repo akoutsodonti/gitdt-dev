@@ -7,7 +7,6 @@ public class Main {
         int a = 5;
         int b = 10;
         int result = add(a,b);
-
         result =add(a,b);
 
         System.out.println("Result: "+ result),;
