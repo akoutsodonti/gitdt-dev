@@ -9,7 +9,7 @@ public class Main {
         int result = add(a,b);
         result =add(a,b);
 
-        System.out.println("Result: "+ result),;
+        System.out.println("Result: "+ result);
     }
 
     public static int add(int a, int b) {
